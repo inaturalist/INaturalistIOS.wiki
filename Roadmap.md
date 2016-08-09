@@ -2,14 +2,14 @@
 - ~~Final screen of new observation flow~~
 - ~~Observation Detail Screen~~
 - ~~News Feed for Projects & Site News~~
-- Redo Project pages
-- Reuse Observation Detail Screen in the Explore Tab
+- ~~Redo Project pages~~
+- ~~Reuse Observation Detail Screen in the Explore Tab~~
 - Background Uploading
 - New User Onboarding
-- Add photo for profile pic
+- ~~Add photo for profile pic~~
 - Make New Observation from Photo Activity
 - Activity Feed
-- Taxon Detail pages
+- ~~Taxon Detail pages~~
 - Taxon chooser (Pending no species guess test)
 - Me tab adding Species and Identifications list (if bodes well on Android) 
 - New Observation Flow 2.0

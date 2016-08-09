@@ -1,7 +1,7 @@
 - ~~Autoupload~~
 - ~~Final screen of new observation flow~~
 - ~~Observation Detail Screen~~
-- News Feed for Projects & Site News (in-progress)
+- ~~News Feed for Projects & Site News~~
 - Redo Project pages
 - Reuse Observation Detail Screen in the Explore Tab
 - Background Uploading

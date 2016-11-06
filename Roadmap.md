@@ -4,12 +4,15 @@
 - ~~News Feed for Projects & Site News~~
 - ~~Redo Project pages~~
 - ~~Reuse Observation Detail Screen in the Explore Tab~~
-- Background Uploading
-- New User Onboarding
+- ~~New User Onboarding~~
 - ~~Add photo for profile pic~~
-- Make New Observation from Photo Activity
-- Activity Feed
+- ~~Background Fetch~~
+- ~~Faving~~
+- ~~Site News Feed~~
+- ~~My Activity Feed~~
 - ~~Taxon Detail pages~~
+- Make New Observation from Photo Activity
+- Others Activity Feed
 - Taxon chooser (Pending no species guess test)
 - Me tab adding Species and Identifications list (if bodes well on Android) 
 - New Observation Flow 2.0
@@ -18,5 +21,4 @@
 - Better Stats & Leaderboards
 - People
 - Notifications from server (instead of polling server)
-- Background Fetch
-- Faving
+- Background Uploading

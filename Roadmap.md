@@ -11,6 +11,7 @@
 - ~~Site News Feed~~
 - ~~My Activity Feed~~
 - ~~Taxon Detail pages~~
+- User Profiles
 - Make New Observation from Photo Activity
 - Others Activity Feed
 - Taxon chooser (Pending no species guess test)

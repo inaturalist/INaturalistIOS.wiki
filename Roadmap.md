@@ -11,7 +11,7 @@
 - ~~Site News Feed~~
 - ~~My Activity Feed~~
 - ~~Taxon Detail pages~~
-- User Profiles
+- User Profiles / People
 - Make New Observation from Photo Activity
 - Others Activity Feed
 - Taxon chooser (Pending no species guess test)
@@ -20,6 +20,5 @@
 - Observation List Redesign (Me Tab)
 - Explore Tab redux
 - Better Stats & Leaderboards
-- People
 - Notifications from server (instead of polling server)
 - Background Uploading

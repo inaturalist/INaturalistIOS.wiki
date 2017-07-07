@@ -25,3 +25,4 @@
 - ~~Site News Feed~~
 - ~~My Activity Feed~~
 - ~~Taxon Detail pages~~
+- ~~Suggestions~~

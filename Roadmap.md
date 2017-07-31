@@ -4,6 +4,7 @@
 - Make New Observation from Photo Activity
 - User Profiles / People
 - Others Activity Feed
+- Messages to/from Users
 - Me tab adding Species and Identifications list
 
 ##More nebulous: 

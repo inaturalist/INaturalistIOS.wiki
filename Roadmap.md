@@ -1,15 +1,16 @@
 ##Upcoming:
-- User Profiles / People
+- Realm Transition
+- Background Uploading
 - Make New Observation from Photo Activity
+- User Profiles / People
 - Others Activity Feed
-- Taxon chooser (Pending no species guess test)
-- Me tab adding Species and Identifications list (if bodes well on Android) 
-- New Observation Flow 2.0
-- Observation List Redesign (Me Tab)
+- Me tab adding Species and Identifications list
+
+##More nebulous: 
 - Explore Tab redux
+- New Observation Flow 2.0
 - Better Stats & Leaderboards
 - Notifications from server (instead of polling server)
-- Background Uploading
 
 ##Done:
 - ~~Autoupload~~

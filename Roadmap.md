@@ -1,4 +1,4 @@
-##Upcoming:
+## Upcoming:
 - Realm Transition
 - Background Uploading
 - Make New Observation from Photo Activity
@@ -7,13 +7,13 @@
 - Messages to/from Users
 - Me tab adding Species and Identifications list and grid view
 
-##More nebulous: 
+## More nebulous: 
 - Explore Tab redux
 - New Observation Flow 2.0
 - Better Stats & Leaderboards
 - Notifications from server (instead of polling server)
 
-##Done:
+## Done:
 - ~~Autoupload~~
 - ~~Final screen of new observation flow~~
 - ~~Observation Detail Screen~~
